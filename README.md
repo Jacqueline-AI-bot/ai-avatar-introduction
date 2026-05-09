@@ -10,7 +10,8 @@ Der Fokus liegt dabei nicht nur auf Technologie selbst, sondern vor allem auf pr
 
 ## Video
 
-AI Avatar Video ansehen
+AI Avatar Video ansehen (https://github.com/Jacqueline-AI-bot/ai-avatar-introduction/blob/main/CV%20ESCRIBA.mp4)
+
 
 
 
